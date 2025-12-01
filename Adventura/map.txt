@@ -1,0 +1,9 @@
+# Mapa textove adventury
+# Format: id|nazev|popis|moznosti
+# Radky zacinajici '#' jsou komentare
+
+1|Vesnice|Stojis na namesti male vesnice. Kolem sebe vidis krcmu, radnici a cestu vedouci k hrbitovu.|Krcma, Radnice, Hrbitov
+2|Krcma|Vstupujes do polostemne krcmy. Vzduch je tezky od dymu a piva. Za pultem stoji hostinsky.|
+3|Radnice|Vstupujes do radnice. Je to velka budova s vysokymi stropy a dubovym nabytkem.|
+4|Hrbitov|Stojis na starem hrbitove. Je tu ticho a chladno. Mezi nahrobky vidis starou kapli.|
+5|Vezeni|Nacházis se ve vezeni. Kamenne zdi jsou studene a vlhke. Jedine svetlo prochazi malym oknem.|
